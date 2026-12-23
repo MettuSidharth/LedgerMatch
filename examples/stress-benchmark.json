@@ -1,0 +1,4110 @@
+{
+  "source": "deterministic fictional data; no private records",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repeats": 3,
+  "development": {
+    "seed": 20261223,
+    "invoices": 314,
+    "payment_rows": 324,
+    "strategies": {
+      "strict": {
+        "overall": {
+          "rows": 324,
+          "full_link_labels": 224,
+          "correct_link": 50,
+          "wrong_link": 30,
+          "held_true_link": 164,
+          "held_no_full_link": 80,
+          "precision": 0.625,
+          "link_recall": 0.22321,
+          "coverage": 0.24691
+        },
+        "by_scenario": {
+          "competing_payments": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "conflicting_id": {
+            "rows": 20,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 20,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "customer_noise": {
+            "rows": 20,
+            "full_link_labels": 20,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.5,
+            "coverage": 0.5
+          },
+          "date_chain": {
+            "rows": 37,
+            "full_link_labels": 37,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 37,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "exact_duplicate": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 0.5
+          },
+          "explicit_clean": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "explicit_wrong_customer": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "future_invoice": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "incorrect_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "missing_invoice": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_invoice_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "missing_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "mixed_reference_chain": {
+            "rows": 30,
+            "full_link_labels": 30,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 20,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.33333,
+            "coverage": 0.33333
+          },
+          "partial_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "partial_referenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_unreferenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "plausible_wrong_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": 0.0,
+            "coverage": 1.0
+          },
+          "symmetric_ambiguity": {
+            "rows": 47,
+            "full_link_labels": 47,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 47,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unknown_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unreferenced_overpayment": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          }
+        },
+        "decision_statuses": {
+          "ambiguous": 84,
+          "amount_mismatch": 20,
+          "competing_payment": 40,
+          "conflicting_id": 20,
+          "customer_mismatch": 10,
+          "duplicate": 10,
+          "matched_inferred": 40,
+          "matched_reference": 40,
+          "unknown_reference": 10,
+          "unmatched": 50
+        },
+        "median_elapsed_ms": 1.503,
+        "elapsed_samples_ms": [
+          2.473,
+          1.503,
+          1.393
+        ],
+        "median_rows_per_second": 215531
+      },
+      "reference_only": {
+        "overall": {
+          "rows": 324,
+          "full_link_labels": 224,
+          "correct_link": 30,
+          "wrong_link": 10,
+          "held_true_link": 184,
+          "held_no_full_link": 100,
+          "precision": 0.75,
+          "link_recall": 0.13393,
+          "coverage": 0.12346
+        },
+        "by_scenario": {
+          "competing_payments": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "conflicting_id": {
+            "rows": 20,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 20,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "customer_noise": {
+            "rows": 20,
+            "full_link_labels": 20,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 20,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "date_chain": {
+            "rows": 37,
+            "full_link_labels": 37,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 37,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "exact_duplicate": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 0.5
+          },
+          "explicit_clean": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "explicit_wrong_customer": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "future_invoice": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "incorrect_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "missing_invoice": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_invoice_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "mixed_reference_chain": {
+            "rows": 30,
+            "full_link_labels": 30,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 20,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.33333,
+            "coverage": 0.33333
+          },
+          "partial_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_referenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_unreferenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "plausible_wrong_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": 0.0,
+            "coverage": 1.0
+          },
+          "symmetric_ambiguity": {
+            "rows": 47,
+            "full_link_labels": 47,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 47,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unknown_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unreferenced_overpayment": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          }
+        },
+        "decision_statuses": {
+          "held": 284,
+          "matched_reference": 40
+        }
+      },
+      "graph": {
+        "overall": {
+          "rows": 324,
+          "full_link_labels": 224,
+          "correct_link": 107,
+          "wrong_link": 30,
+          "held_true_link": 107,
+          "held_no_full_link": 80,
+          "precision": 0.78102,
+          "link_recall": 0.47768,
+          "coverage": 0.42284
+        },
+        "by_scenario": {
+          "competing_payments": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "conflicting_id": {
+            "rows": 20,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 20,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "customer_noise": {
+            "rows": 20,
+            "full_link_labels": 20,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.5,
+            "coverage": 0.5
+          },
+          "date_chain": {
+            "rows": 37,
+            "full_link_labels": 37,
+            "correct_link": 37,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "exact_duplicate": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 0.5
+          },
+          "explicit_clean": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "explicit_wrong_customer": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "future_invoice": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "incorrect_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "missing_invoice": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_invoice_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "missing_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "mixed_reference_chain": {
+            "rows": 30,
+            "full_link_labels": 30,
+            "correct_link": 30,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "partial_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "partial_referenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_unreferenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "plausible_wrong_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": 0.0,
+            "coverage": 1.0
+          },
+          "symmetric_ambiguity": {
+            "rows": 47,
+            "full_link_labels": 47,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 47,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unknown_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unreferenced_overpayment": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          }
+        },
+        "decision_statuses": {
+          "ambiguous": 47,
+          "amount_mismatch": 20,
+          "competing_payment": 20,
+          "conflicting_id": 20,
+          "customer_mismatch": 10,
+          "duplicate": 10,
+          "matched_graph": 97,
+          "matched_reference": 40,
+          "unknown_reference": 10,
+          "unmatched": 50
+        },
+        "median_elapsed_ms": 3.688,
+        "elapsed_samples_ms": [
+          3.895,
+          3.407,
+          3.688
+        ],
+        "median_rows_per_second": 87860
+      }
+    }
+  },
+  "heldout": {
+    "seed": 20261224,
+    "invoices": 311,
+    "payment_rows": 321,
+    "strategies": {
+      "strict": {
+        "overall": {
+          "rows": 321,
+          "full_link_labels": 221,
+          "correct_link": 50,
+          "wrong_link": 30,
+          "held_true_link": 161,
+          "held_no_full_link": 80,
+          "precision": 0.625,
+          "link_recall": 0.22624,
+          "coverage": 0.24922
+        },
+        "by_scenario": {
+          "competing_payments": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "conflicting_id": {
+            "rows": 20,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 20,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "customer_noise": {
+            "rows": 20,
+            "full_link_labels": 20,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.5,
+            "coverage": 0.5
+          },
+          "date_chain": {
+            "rows": 38,
+            "full_link_labels": 38,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 38,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "exact_duplicate": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 0.5
+          },
+          "explicit_clean": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "explicit_wrong_customer": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "future_invoice": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "incorrect_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "missing_invoice": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_invoice_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "missing_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "mixed_reference_chain": {
+            "rows": 30,
+            "full_link_labels": 30,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 20,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.33333,
+            "coverage": 0.33333
+          },
+          "partial_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "partial_referenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_unreferenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "plausible_wrong_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": 0.0,
+            "coverage": 1.0
+          },
+          "symmetric_ambiguity": {
+            "rows": 43,
+            "full_link_labels": 43,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 43,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unknown_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unreferenced_overpayment": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          }
+        },
+        "decision_statuses": {
+          "ambiguous": 81,
+          "amount_mismatch": 20,
+          "competing_payment": 40,
+          "conflicting_id": 20,
+          "customer_mismatch": 10,
+          "duplicate": 10,
+          "matched_inferred": 40,
+          "matched_reference": 40,
+          "unknown_reference": 10,
+          "unmatched": 50
+        },
+        "median_elapsed_ms": 1.789,
+        "elapsed_samples_ms": [
+          1.931,
+          1.714,
+          1.789
+        ],
+        "median_rows_per_second": 179424
+      },
+      "reference_only": {
+        "overall": {
+          "rows": 321,
+          "full_link_labels": 221,
+          "correct_link": 30,
+          "wrong_link": 10,
+          "held_true_link": 181,
+          "held_no_full_link": 100,
+          "precision": 0.75,
+          "link_recall": 0.13575,
+          "coverage": 0.12461
+        },
+        "by_scenario": {
+          "competing_payments": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "conflicting_id": {
+            "rows": 20,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 20,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "customer_noise": {
+            "rows": 20,
+            "full_link_labels": 20,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 20,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "date_chain": {
+            "rows": 38,
+            "full_link_labels": 38,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 38,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "exact_duplicate": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 0.5
+          },
+          "explicit_clean": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "explicit_wrong_customer": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "future_invoice": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "incorrect_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "missing_invoice": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_invoice_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "mixed_reference_chain": {
+            "rows": 30,
+            "full_link_labels": 30,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 20,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.33333,
+            "coverage": 0.33333
+          },
+          "partial_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_referenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_unreferenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "plausible_wrong_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": 0.0,
+            "coverage": 1.0
+          },
+          "symmetric_ambiguity": {
+            "rows": 43,
+            "full_link_labels": 43,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 43,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unknown_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unreferenced_overpayment": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          }
+        },
+        "decision_statuses": {
+          "held": 281,
+          "matched_reference": 40
+        }
+      },
+      "graph": {
+        "overall": {
+          "rows": 321,
+          "full_link_labels": 221,
+          "correct_link": 108,
+          "wrong_link": 30,
+          "held_true_link": 103,
+          "held_no_full_link": 80,
+          "precision": 0.78261,
+          "link_recall": 0.48869,
+          "coverage": 0.42991
+        },
+        "by_scenario": {
+          "competing_payments": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "conflicting_id": {
+            "rows": 20,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 20,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "customer_noise": {
+            "rows": 20,
+            "full_link_labels": 20,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 0.5,
+            "coverage": 0.5
+          },
+          "date_chain": {
+            "rows": 38,
+            "full_link_labels": 38,
+            "correct_link": 38,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "exact_duplicate": {
+            "rows": 20,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 0.5
+          },
+          "explicit_clean": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "explicit_wrong_customer": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "future_invoice": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "incorrect_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "missing_invoice": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "missing_invoice_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "missing_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 10,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "mixed_reference_chain": {
+            "rows": 30,
+            "full_link_labels": 30,
+            "correct_link": 30,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 1.0,
+            "link_recall": 1.0,
+            "coverage": 1.0
+          },
+          "partial_collision": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": null,
+            "coverage": 1.0
+          },
+          "partial_referenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "partial_unreferenced": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          },
+          "plausible_wrong_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 10,
+            "held_true_link": 0,
+            "held_no_full_link": 0,
+            "precision": 0.0,
+            "link_recall": 0.0,
+            "coverage": 1.0
+          },
+          "symmetric_ambiguity": {
+            "rows": 43,
+            "full_link_labels": 43,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 43,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unknown_reference": {
+            "rows": 10,
+            "full_link_labels": 10,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "unreferenced_overpayment": {
+            "rows": 10,
+            "full_link_labels": 0,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 0,
+            "held_no_full_link": 10,
+            "precision": null,
+            "link_recall": null,
+            "coverage": 0.0
+          }
+        },
+        "decision_statuses": {
+          "ambiguous": 43,
+          "amount_mismatch": 20,
+          "competing_payment": 20,
+          "conflicting_id": 20,
+          "customer_mismatch": 10,
+          "duplicate": 10,
+          "matched_graph": 98,
+          "matched_reference": 40,
+          "unknown_reference": 10,
+          "unmatched": 50
+        },
+        "median_elapsed_ms": 3.399,
+        "elapsed_samples_ms": [
+          3.279,
+          3.706,
+          3.399
+        ],
+        "median_rows_per_second": 94438
+      }
+    }
+  },
+  "scale": [
+    {
+      "groups": 100,
+      "seed": 20261224,
+      "invoices": 157,
+      "payment_rows": 162,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 162,
+            "full_link_labels": 112,
+            "correct_link": 25,
+            "wrong_link": 15,
+            "held_true_link": 82,
+            "held_no_full_link": 40,
+            "precision": 0.625,
+            "link_recall": 0.22321,
+            "coverage": 0.24691
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 10,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 10,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 10,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 10,
+              "full_link_labels": 10,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.5,
+              "coverage": 0.5
+            },
+            "date_chain": {
+              "rows": 21,
+              "full_link_labels": 21,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 21,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "exact_duplicate": {
+              "rows": 10,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "missing_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "mixed_reference_chain": {
+              "rows": 15,
+              "full_link_labels": 15,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 10,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.33333,
+              "coverage": 0.33333
+            },
+            "partial_collision": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "partial_referenced": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 21,
+              "full_link_labels": 21,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 21,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 42,
+            "amount_mismatch": 10,
+            "competing_payment": 20,
+            "conflicting_id": 10,
+            "customer_mismatch": 5,
+            "duplicate": 5,
+            "matched_inferred": 20,
+            "matched_reference": 20,
+            "unknown_reference": 5,
+            "unmatched": 25
+          },
+          "median_elapsed_ms": 0.745,
+          "elapsed_samples_ms": [
+            0.722,
+            1.188,
+            0.745
+          ],
+          "median_rows_per_second": 217586
+        },
+        "reference_only": {
+          "overall": {
+            "rows": 162,
+            "full_link_labels": 112,
+            "correct_link": 15,
+            "wrong_link": 5,
+            "held_true_link": 92,
+            "held_no_full_link": 50,
+            "precision": 0.75,
+            "link_recall": 0.13393,
+            "coverage": 0.12346
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 10,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 10,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 10,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 10,
+              "full_link_labels": 10,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 10,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "date_chain": {
+              "rows": 21,
+              "full_link_labels": 21,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 21,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "exact_duplicate": {
+              "rows": 10,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "mixed_reference_chain": {
+              "rows": 15,
+              "full_link_labels": 15,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 10,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.33333,
+              "coverage": 0.33333
+            },
+            "partial_collision": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_referenced": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 21,
+              "full_link_labels": 21,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 21,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "held": 142,
+            "matched_reference": 20
+          }
+        },
+        "graph": {
+          "overall": {
+            "rows": 162,
+            "full_link_labels": 112,
+            "correct_link": 56,
+            "wrong_link": 15,
+            "held_true_link": 51,
+            "held_no_full_link": 40,
+            "precision": 0.78873,
+            "link_recall": 0.5,
+            "coverage": 0.43827
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 10,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 10,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 10,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 10,
+              "full_link_labels": 10,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.5,
+              "coverage": 0.5
+            },
+            "date_chain": {
+              "rows": 21,
+              "full_link_labels": 21,
+              "correct_link": 21,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "exact_duplicate": {
+              "rows": 10,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "missing_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 5,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "mixed_reference_chain": {
+              "rows": 15,
+              "full_link_labels": 15,
+              "correct_link": 15,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "partial_collision": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "partial_referenced": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 5,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 21,
+              "full_link_labels": 21,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 21,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 5,
+              "full_link_labels": 5,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 5,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 5,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 5,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 21,
+            "amount_mismatch": 10,
+            "competing_payment": 10,
+            "conflicting_id": 10,
+            "customer_mismatch": 5,
+            "duplicate": 5,
+            "matched_graph": 51,
+            "matched_reference": 20,
+            "unknown_reference": 5,
+            "unmatched": 25
+          },
+          "median_elapsed_ms": 1.522,
+          "elapsed_samples_ms": [
+            1.522,
+            1.685,
+            1.461
+          ],
+          "median_rows_per_second": 106445
+        }
+      }
+    },
+    {
+      "groups": 1000,
+      "seed": 20261224,
+      "invoices": 1567,
+      "payment_rows": 1617,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 1617,
+            "full_link_labels": 1117,
+            "correct_link": 250,
+            "wrong_link": 150,
+            "held_true_link": 817,
+            "held_no_full_link": 400,
+            "precision": 0.625,
+            "link_recall": 0.22381,
+            "coverage": 0.24737
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 100,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 100,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 100,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 100,
+              "full_link_labels": 100,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.5,
+              "coverage": 0.5
+            },
+            "date_chain": {
+              "rows": 205,
+              "full_link_labels": 205,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 205,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "exact_duplicate": {
+              "rows": 100,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "missing_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "mixed_reference_chain": {
+              "rows": 150,
+              "full_link_labels": 150,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 100,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.33333,
+              "coverage": 0.33333
+            },
+            "partial_collision": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "partial_referenced": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 212,
+              "full_link_labels": 212,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 212,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 417,
+            "amount_mismatch": 100,
+            "competing_payment": 200,
+            "conflicting_id": 100,
+            "customer_mismatch": 50,
+            "duplicate": 50,
+            "matched_inferred": 200,
+            "matched_reference": 200,
+            "unknown_reference": 50,
+            "unmatched": 250
+          },
+          "median_elapsed_ms": 8.783,
+          "elapsed_samples_ms": [
+            12.313,
+            8.783,
+            8.393
+          ],
+          "median_rows_per_second": 184108
+        },
+        "reference_only": {
+          "overall": {
+            "rows": 1617,
+            "full_link_labels": 1117,
+            "correct_link": 150,
+            "wrong_link": 50,
+            "held_true_link": 917,
+            "held_no_full_link": 500,
+            "precision": 0.75,
+            "link_recall": 0.13429,
+            "coverage": 0.12369
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 100,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 100,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 100,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 100,
+              "full_link_labels": 100,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 100,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "date_chain": {
+              "rows": 205,
+              "full_link_labels": 205,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 205,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "exact_duplicate": {
+              "rows": 100,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "mixed_reference_chain": {
+              "rows": 150,
+              "full_link_labels": 150,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 100,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.33333,
+              "coverage": 0.33333
+            },
+            "partial_collision": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_referenced": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 212,
+              "full_link_labels": 212,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 212,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "held": 1417,
+            "matched_reference": 200
+          }
+        },
+        "graph": {
+          "overall": {
+            "rows": 1617,
+            "full_link_labels": 1117,
+            "correct_link": 555,
+            "wrong_link": 150,
+            "held_true_link": 512,
+            "held_no_full_link": 400,
+            "precision": 0.78723,
+            "link_recall": 0.49687,
+            "coverage": 0.43599
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 100,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 100,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 100,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 100,
+              "full_link_labels": 100,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.5,
+              "coverage": 0.5
+            },
+            "date_chain": {
+              "rows": 205,
+              "full_link_labels": 205,
+              "correct_link": 205,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "exact_duplicate": {
+              "rows": 100,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "missing_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 50,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "mixed_reference_chain": {
+              "rows": 150,
+              "full_link_labels": 150,
+              "correct_link": 150,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "partial_collision": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "partial_referenced": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 50,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 212,
+              "full_link_labels": 212,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 212,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 50,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 50,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 212,
+            "amount_mismatch": 100,
+            "competing_payment": 100,
+            "conflicting_id": 100,
+            "customer_mismatch": 50,
+            "duplicate": 50,
+            "matched_graph": 505,
+            "matched_reference": 200,
+            "unknown_reference": 50,
+            "unmatched": 250
+          },
+          "median_elapsed_ms": 17.201,
+          "elapsed_samples_ms": [
+            16.678,
+            17.201,
+            18.467
+          ],
+          "median_rows_per_second": 94008
+        }
+      }
+    },
+    {
+      "groups": 5000,
+      "seed": 20261224,
+      "invoices": 7815,
+      "payment_rows": 8065,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 8065,
+            "full_link_labels": 5565,
+            "correct_link": 1250,
+            "wrong_link": 750,
+            "held_true_link": 4065,
+            "held_no_full_link": 2000,
+            "precision": 0.625,
+            "link_recall": 0.22462,
+            "coverage": 0.24799
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 500,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 500,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 500,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 500,
+              "full_link_labels": 500,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.5,
+              "coverage": 0.5
+            },
+            "date_chain": {
+              "rows": 988,
+              "full_link_labels": 988,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 988,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "exact_duplicate": {
+              "rows": 500,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "missing_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "mixed_reference_chain": {
+              "rows": 750,
+              "full_link_labels": 750,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 500,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.33333,
+              "coverage": 0.33333
+            },
+            "partial_collision": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "partial_referenced": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 1077,
+              "full_link_labels": 1077,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 1077,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 2065,
+            "amount_mismatch": 500,
+            "competing_payment": 1000,
+            "conflicting_id": 500,
+            "customer_mismatch": 250,
+            "duplicate": 250,
+            "matched_inferred": 1000,
+            "matched_reference": 1000,
+            "unknown_reference": 250,
+            "unmatched": 1250
+          },
+          "median_elapsed_ms": 118.095,
+          "elapsed_samples_ms": [
+            118.095,
+            82.064,
+            128.841
+          ],
+          "median_rows_per_second": 68292
+        },
+        "reference_only": {
+          "overall": {
+            "rows": 8065,
+            "full_link_labels": 5565,
+            "correct_link": 750,
+            "wrong_link": 250,
+            "held_true_link": 4565,
+            "held_no_full_link": 2500,
+            "precision": 0.75,
+            "link_recall": 0.13477,
+            "coverage": 0.12399
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 500,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 500,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 500,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 500,
+              "full_link_labels": 500,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 500,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "date_chain": {
+              "rows": 988,
+              "full_link_labels": 988,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 988,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "exact_duplicate": {
+              "rows": 500,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "mixed_reference_chain": {
+              "rows": 750,
+              "full_link_labels": 750,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 500,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.33333,
+              "coverage": 0.33333
+            },
+            "partial_collision": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_referenced": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 1077,
+              "full_link_labels": 1077,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 1077,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "held": 7065,
+            "matched_reference": 1000
+          }
+        },
+        "graph": {
+          "overall": {
+            "rows": 8065,
+            "full_link_labels": 5565,
+            "correct_link": 2738,
+            "wrong_link": 750,
+            "held_true_link": 2577,
+            "held_no_full_link": 2000,
+            "precision": 0.78498,
+            "link_recall": 0.492,
+            "coverage": 0.43249
+          },
+          "by_scenario": {
+            "competing_payments": {
+              "rows": 500,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "conflicting_id": {
+              "rows": 500,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 500,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "customer_noise": {
+              "rows": 500,
+              "full_link_labels": 500,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.5,
+              "coverage": 0.5
+            },
+            "date_chain": {
+              "rows": 988,
+              "full_link_labels": 988,
+              "correct_link": 988,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "exact_duplicate": {
+              "rows": 500,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 0.5
+            },
+            "explicit_clean": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "explicit_wrong_customer": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "future_invoice": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "incorrect_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "missing_invoice": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "missing_invoice_collision": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "missing_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 250,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "mixed_reference_chain": {
+              "rows": 750,
+              "full_link_labels": 750,
+              "correct_link": 750,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 1.0,
+              "coverage": 1.0
+            },
+            "partial_collision": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 1.0
+            },
+            "partial_referenced": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "partial_unreferenced": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "plausible_wrong_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 250,
+              "held_true_link": 0,
+              "held_no_full_link": 0,
+              "precision": 0.0,
+              "link_recall": 0.0,
+              "coverage": 1.0
+            },
+            "symmetric_ambiguity": {
+              "rows": 1077,
+              "full_link_labels": 1077,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 1077,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unknown_reference": {
+              "rows": 250,
+              "full_link_labels": 250,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 250,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            },
+            "unreferenced_overpayment": {
+              "rows": 250,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 250,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 1077,
+            "amount_mismatch": 500,
+            "competing_payment": 500,
+            "conflicting_id": 500,
+            "customer_mismatch": 250,
+            "duplicate": 250,
+            "matched_graph": 2488,
+            "matched_reference": 1000,
+            "unknown_reference": 250,
+            "unmatched": 1250
+          },
+          "median_elapsed_ms": 161.383,
+          "elapsed_samples_ms": [
+            161.383,
+            215.657,
+            141.365
+          ],
+          "median_rows_per_second": 49974
+        }
+      }
+    }
+  ],
+  "dense_worst_case": [
+    {
+      "bucket_size": 50,
+      "candidate_edges": 2500,
+      "invoices": 50,
+      "payment_rows": 50,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 50,
+            "full_link_labels": 50,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 50,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 50
+          },
+          "median_elapsed_ms": 0.35,
+          "elapsed_samples_ms": [
+            0.655,
+            0.269,
+            0.35
+          ],
+          "median_rows_per_second": 142905
+        },
+        "reference_only": {
+          "overall": {
+            "rows": 50,
+            "full_link_labels": 50,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 50,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "held": 50
+          }
+        },
+        "graph": {
+          "overall": {
+            "rows": 50,
+            "full_link_labels": 50,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 50,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 50,
+              "full_link_labels": 50,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 50,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "graph_limit": 50
+          },
+          "median_elapsed_ms": 0.158,
+          "elapsed_samples_ms": [
+            0.206,
+            0.158,
+            0.151
+          ],
+          "median_rows_per_second": 316827
+        }
+      }
+    },
+    {
+      "bucket_size": 1000,
+      "candidate_edges": 1000000,
+      "invoices": 1000,
+      "payment_rows": 1000,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 1000,
+            "full_link_labels": 1000,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 1000,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 1000,
+              "full_link_labels": 1000,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 1000,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 1000
+          },
+          "median_elapsed_ms": 8.667,
+          "elapsed_samples_ms": [
+            9.182,
+            8.667,
+            5.073
+          ],
+          "median_rows_per_second": 115378
+        },
+        "reference_only": {
+          "overall": {
+            "rows": 1000,
+            "full_link_labels": 1000,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 1000,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 1000,
+              "full_link_labels": 1000,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 1000,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "held": 1000
+          }
+        },
+        "graph": {
+          "overall": {
+            "rows": 1000,
+            "full_link_labels": 1000,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 1000,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 1000,
+              "full_link_labels": 1000,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 1000,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "graph_limit": 1000
+          },
+          "median_elapsed_ms": 3.621,
+          "elapsed_samples_ms": [
+            4.217,
+            3.621,
+            3.541
+          ],
+          "median_rows_per_second": 276172
+        }
+      }
+    },
+    {
+      "bucket_size": 10000,
+      "candidate_edges": 100000000,
+      "invoices": 10000,
+      "payment_rows": 10000,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 10000,
+            "full_link_labels": 10000,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10000,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 10000,
+              "full_link_labels": 10000,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 10000,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 10000
+          },
+          "median_elapsed_ms": 109.676,
+          "elapsed_samples_ms": [
+            118.857,
+            94.998,
+            109.676
+          ],
+          "median_rows_per_second": 91178
+        },
+        "reference_only": {
+          "overall": {
+            "rows": 10000,
+            "full_link_labels": 10000,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10000,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 10000,
+              "full_link_labels": 10000,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 10000,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "held": 10000
+          }
+        },
+        "graph": {
+          "overall": {
+            "rows": 10000,
+            "full_link_labels": 10000,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 10000,
+            "held_no_full_link": 0,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "dense_ambiguous": {
+              "rows": 10000,
+              "full_link_labels": 10000,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 10000,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "graph_limit": 10000
+          },
+          "median_elapsed_ms": 53.498,
+          "elapsed_samples_ms": [
+            55.823,
+            43.838,
+            53.498
+          ],
+          "median_rows_per_second": 186924
+        }
+      }
+    }
+  ]
+}

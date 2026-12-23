@@ -1,0 +1,23 @@
+[
+  {
+    "vertices_per_side": 50,
+    "edges": 1275,
+    "reference_median_ms": 20.607,
+    "optimized_median_ms": 1.328,
+    "speedup": 15.52
+  },
+  {
+    "vertices_per_side": 100,
+    "edges": 5050,
+    "reference_median_ms": 166.155,
+    "optimized_median_ms": 3.724,
+    "speedup": 44.62
+  },
+  {
+    "vertices_per_side": 200,
+    "edges": 20100,
+    "reference_median_ms": 888.661,
+    "optimized_median_ms": 15.802,
+    "speedup": 56.24
+  }
+]

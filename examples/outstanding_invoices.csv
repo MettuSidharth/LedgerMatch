@@ -1,0 +1,7 @@
+﻿invoice_id,customer,invoice_date,amount
+INV-1003,Sunset Studio,2026-12-02,2400.00
+INV-1004,Sunset Studio,2026-12-03,2400.00
+INV-1005,Bamboo Office,2026-12-05,3150.00
+INV-1007,Peacock Prints,2026-12-08,700.00
+INV-1008,Amber Fitness,2026-12-09,1800.00
+INV-1009,Cloudline Design,2026-12-12,999.99

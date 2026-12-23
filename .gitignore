@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+demo-output/
+.DS_Store
+Thumbs.db
+_github_release/
+demo-v*.snapshot.html
+strict-demo/
+graph-demo/

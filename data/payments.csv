@@ -1,0 +1,16 @@
+payment_id,reference,customer,payment_date,amount
+PAY-501,INV-1001,Marigold Cafe,2026-12-03,1250.50
+PAY-502,,Riverbend Books,2026-12-04,780.75
+PAY-503,,Sunset Studio,2026-12-06,2400.00
+PAY-504,INV-1005,Bamboo Office,2026-12-07,3000.00
+PAY-505,INV-1006,Jasmine Workshop,2026-12-07,960.00
+PAY-505,INV-1006,Jasmine Workshop,2026-12-07,960.00
+PAY-506,INV-9999,Unknown Shop,2026-12-08,200.00
+PAY-507,INV-1007,Peacock Prints,2026-12-08,700.00
+PAY-508,INV-1007,Peacock Prints,2026-12-09,700.00
+PAY-509,INV-1008,Other Fitness,2026-12-11,1800.00
+PAY-510,INV-1009,Cloudline Design,2026-12-10,999.99
+PAY-511,,Lotus Learning,2026-12-16,450.25
+PAY-512,,Blue Market,2026-12-16,100.00
+PAY-513,,Unknown Shop,2026-12-17,550.00
+PAY-513,,Unknown Shop,2026-12-17,555.00

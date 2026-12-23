@@ -1,0 +1,7 @@
+invoice_id,customer,invoice_date,amount
+I1-0,Fictional business 1,2026-12-01,950.00
+I1-1,Fictional business 1,2026-12-02,950.00
+I21-0,Fictional business 21,2026-12-01,950.00
+I21-1,Fictional business 21,2026-12-02,950.00
+I41-0,Fictional business 41,2026-12-01,950.00
+I41-1,Fictional business 41,2026-12-02,950.00

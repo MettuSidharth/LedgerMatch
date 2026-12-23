@@ -1,0 +1,16 @@
+{
+  "strategy": "strict",
+  "currency": "INR",
+  "invoices": 10,
+  "payment_rows": 15,
+  "matched_invoices": 4,
+  "outstanding_invoices": 6,
+  "review_rows": 10,
+  "duplicate_rows": 1,
+  "raw_payment_total": "15406.49",
+  "matched_total": "3441.50",
+  "review_total": "11004.99",
+  "duplicate_total": "960.00",
+  "invoice_total": "14891.49",
+  "outstanding_total": "11449.99"
+}

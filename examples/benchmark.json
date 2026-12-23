@@ -1,0 +1,42 @@
+{
+  "strict": {
+    "cases": {
+      "date_constrained": {
+        "correct": 0,
+        "wrong": 0,
+        "held": 40
+      },
+      "ambiguous": {
+        "correct": 0,
+        "wrong": 0,
+        "held": 40
+      },
+      "explicit": {
+        "correct": 40,
+        "wrong": 0,
+        "held": 0
+      }
+    },
+    "elapsed_ms": 4.603
+  },
+  "graph": {
+    "cases": {
+      "date_constrained": {
+        "correct": 40,
+        "wrong": 0,
+        "held": 0
+      },
+      "ambiguous": {
+        "correct": 0,
+        "wrong": 0,
+        "held": 40
+      },
+      "explicit": {
+        "correct": 40,
+        "wrong": 0,
+        "held": 0
+      }
+    },
+    "elapsed_ms": 4.198
+  }
+}

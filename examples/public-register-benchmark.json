@@ -1,0 +1,207 @@
+{
+  "source": "https://huggingface.co/datasets/moteml/match-payment-bench",
+  "revision": "cb5dd5b28bef0dd93d2651b36f9651042798582c",
+  "subset": "urbana",
+  "source_notice": "City of Urbana, Illinois, Open Expenditures\nhttps://illinois-edp.data.socrata.com/d/p34w-i7rn\nPublished as public domain. Most recent rows fetched 2026-12-08; payments of the last 30 days of the file, invoices open in that window.",
+  "license": "publisher card: public-domain-and-cc-by; Urbana SOURCE.txt describes city register as public domain; credit MoteML and City of Urbana",
+  "sha256": {
+    "payments.csv": "68e2bab16571f73a7562f8bfa88646ccc3576d066280a297fa69e0a3018be4df",
+    "payments_bank.csv": "87a47a4b33508881f914913daba217ab730d71032a022cd611a9a8a33719c71c",
+    "open_invoices.csv": "fa722f5aed94f5a16e9ae59d7d69304b0d865af58ab630f1d9a05fc658ef3c9b",
+    "answer_key.csv": "8e3db0ce7b21dd3562d9f6f46b3e6b98e5b8f85fc770c8ed355486daa68e7381",
+    "SOURCE.txt": "7ee877f82c983b55a14913da016f7ae0fb6f22cdd766e2595759208bb239a212"
+  },
+  "counted_in_usd": true,
+  "protocol": "batch matcher over all positive cent-valued records (bank outflow sign normalized); names/IDs anonymized in memory; multi-invoice answers are not one-to-one links; no source rows redistributed",
+  "counts": {
+    "source_invoice_rows": 555,
+    "excluded_invoice_rows": 11,
+    "answer_key_rows": 370
+  },
+  "variants": {
+    "payments.csv": {
+      "source_payment_rows": 370,
+      "excluded_payment_rows": {},
+      "invoice_rows": 544,
+      "payment_rows": 370,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 370,
+            "full_link_labels": 286,
+            "correct_link": 278,
+            "wrong_link": 1,
+            "held_true_link": 8,
+            "held_no_full_link": 83,
+            "precision": 0.99642,
+            "link_recall": 0.97203,
+            "coverage": 0.75405
+          },
+          "by_scenario": {
+            "multiple_or_no_invoice_labels": {
+              "rows": 84,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 1,
+              "held_true_link": 0,
+              "held_no_full_link": 83,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 0.0119
+            },
+            "single_full_invoice": {
+              "rows": 286,
+              "full_link_labels": 286,
+              "correct_link": 278,
+              "wrong_link": 0,
+              "held_true_link": 8,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.97203,
+              "coverage": 0.97203
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 8,
+            "matched_inferred": 279,
+            "unmatched": 83
+          },
+          "median_elapsed_ms": 2.963
+        },
+        "graph": {
+          "overall": {
+            "rows": 370,
+            "full_link_labels": 286,
+            "correct_link": 278,
+            "wrong_link": 1,
+            "held_true_link": 8,
+            "held_no_full_link": 83,
+            "precision": 0.99642,
+            "link_recall": 0.97203,
+            "coverage": 0.75405
+          },
+          "by_scenario": {
+            "multiple_or_no_invoice_labels": {
+              "rows": 84,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 1,
+              "held_true_link": 0,
+              "held_no_full_link": 83,
+              "precision": 0.0,
+              "link_recall": null,
+              "coverage": 0.0119
+            },
+            "single_full_invoice": {
+              "rows": 286,
+              "full_link_labels": 286,
+              "correct_link": 278,
+              "wrong_link": 0,
+              "held_true_link": 8,
+              "held_no_full_link": 0,
+              "precision": 1.0,
+              "link_recall": 0.97203,
+              "coverage": 0.97203
+            }
+          },
+          "decision_statuses": {
+            "ambiguous": 8,
+            "matched_graph": 279,
+            "unmatched": 83
+          },
+          "median_elapsed_ms": 5.343
+        }
+      }
+    },
+    "payments_bank.csv": {
+      "source_payment_rows": 370,
+      "excluded_payment_rows": {},
+      "invoice_rows": 544,
+      "payment_rows": 370,
+      "strategies": {
+        "strict": {
+          "overall": {
+            "rows": 370,
+            "full_link_labels": 286,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 286,
+            "held_no_full_link": 84,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "multiple_or_no_invoice_labels": {
+              "rows": 84,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 84,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "single_full_invoice": {
+              "rows": 286,
+              "full_link_labels": 286,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 286,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "unmatched": 370
+          },
+          "median_elapsed_ms": 2.01
+        },
+        "graph": {
+          "overall": {
+            "rows": 370,
+            "full_link_labels": 286,
+            "correct_link": 0,
+            "wrong_link": 0,
+            "held_true_link": 286,
+            "held_no_full_link": 84,
+            "precision": null,
+            "link_recall": 0.0,
+            "coverage": 0.0
+          },
+          "by_scenario": {
+            "multiple_or_no_invoice_labels": {
+              "rows": 84,
+              "full_link_labels": 0,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 0,
+              "held_no_full_link": 84,
+              "precision": null,
+              "link_recall": null,
+              "coverage": 0.0
+            },
+            "single_full_invoice": {
+              "rows": 286,
+              "full_link_labels": 286,
+              "correct_link": 0,
+              "wrong_link": 0,
+              "held_true_link": 286,
+              "held_no_full_link": 0,
+              "precision": null,
+              "link_recall": 0.0,
+              "coverage": 0.0
+            }
+          },
+          "decision_statuses": {
+            "unmatched": 370
+          },
+          "median_elapsed_ms": 1.613
+        }
+      }
+    }
+  }
+}
