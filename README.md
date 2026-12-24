@@ -2,6 +2,10 @@
 
 **A small, audit-friendly invoice and payment reconciliation tool in Python.**
 
+[![Tests](https://github.com/MettuSidharth/LedgerMatch/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MettuSidharth/LedgerMatch/actions/workflows/ci.yml)
+
+Python 3.10+ · CI matrix: Python 3.10 and 3.12 on Windows and Linux.
+
 ![Illustration of the date-constrained payment routing preset](docs/matching-workflow.svg)
 
 > **Explore the demo:** Run `python -B demo_server.py`, then open [localhost:8765](http://127.0.0.1:8765/). Try a dated matching chain, ambiguous records, and deliberate failure cases, edit fictional rows, and compare both live strategies. The graph is driven by the Python reconciliation engine, not a static illustration.
