@@ -18,7 +18,7 @@ Open [http://127.0.0.1:8765/](http://127.0.0.1:8765/) in your browser. Close the
 3. Open "Reference wins": a valid supplied reference takes priority before inference.
 4. Load "Dirty statement" to see a repeated payment, a short payment, a missing reference and an unknown customer held or excluded.
 5. "A plausible wrong link" and "Partial payment collision" show actual errors. Correct-looking fields can still describe the wrong invoice. This is why neither strategy is trusted to post money without independent review.
-6. Edit a row or add one. Run again. The UI now hides truth scores because no ground-truth labels exist for custom inputs. It still shows candidate edges, proposals, reasons and exact accounting identities.
+6. Edit a row or add one. The comparison refreshes automatically; Run remains available. The UI now hides truth scores because no ground-truth labels exist for custom inputs. It still shows candidate edges, proposals, reasons and exact accounting identities.
 
 ## How it works
 
@@ -32,3 +32,5 @@ python -B -m unittest discover -s tests -p test_demo.py -v
 
 The sandbox accepts at most 24 invoice and 24 payment rows for a legible diagram. Larger actual test workloads belong in the CLI or stress benchmark. This does not add partial, multi-invoice, currency conversion or bank settlement support.
 
+
+[Repeat validation: screenshot, 1,535 cross-engine cases and additional stress evidence](docs/repeat-validation.md).
